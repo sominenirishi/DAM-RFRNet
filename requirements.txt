@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=9.0.0
+numpy>=1.20.0
+opencv-python>=4.5.0
+matplotlib>=3.5.0
+pandas>=1.5.0
+tqdm>=4.60.0
+pytorch-msssim>=0.2.1
+streamlit>=1.20.0
+requests>=2.28.0
+# Optional dependencies:
+# ultralytics   # YOLOv8 object detection in detection_module.py (falls back to Faster R-CNN)
+# kagglehub     # Dataset downloads in download_kaggle.py / launch_kaggle_training.py

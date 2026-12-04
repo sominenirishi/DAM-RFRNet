@@ -1,0 +1,29 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large local datasets (excluded from Git; keep sample demo pair image_001.jpg)
+coco/
+VOC/
+data/clean/*
+data/hazy/*
+!data/clean/image_001.jpg
+!data/hazy/image_001.jpg
+
+# Archives & temporary extraction artifacts
+*.zip
+temp_pdf_imgs/
+user_pdf_dump.txt
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
